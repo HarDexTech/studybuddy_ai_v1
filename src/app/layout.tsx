@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: 'StudyBuddy AI',
   description:
     'Upload documents and generate tests to supercharge your study sessions.',
+  other: {
+    'mamori-verification':
+      'n3T8GinG7c3pyYWDL5m9oA7CVNOLVQ8t',
+  },
 };
 
 export default function RootLayout({
